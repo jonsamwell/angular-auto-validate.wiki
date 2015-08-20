@@ -14,21 +14,25 @@ Inject the jcs-auto-validate into your application
 
 If you are using bootstrap 3 that's it, unless you wish the valid and invalid states of your controls to be indicated via icons, otherwise auto-validate is setup!
 
-`angular.module('my-app')
+`
+angular.module('my-app')
         .run([
         'bootstrap3ElementModifier',
         function (bootstrap3ElementModifier) {
               bootstrap3ElementModifier.enableValidationStateIcons(true);
-       }]);`
+       }]);
+`
 
 if you are using Foundation 5 you will need to set the Foundation 5 element modifier as the default one
 
-`angular.module('my-app')
+`
+angular.module('my-app')
        .run([
        'validator',
        'foundation5ElementModifier',
        function (validator, foundation5ElementModifier) {
            validator.setDefaultElementModifier(foundation5ElementModifier.key);
-       }]);`
+       }]);
+`
 
 If you are not using Bootstrap3 or Foundation5 you will need to create a custom element modifier so see the below section
