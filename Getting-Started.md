@@ -1,5 +1,9 @@
 For the best overview of the module and module architecture see my original [blog post here](http://jonsamwell.com/dynamic-angularjs-validation/).
 
+Or
+
+See the basic working [Plunker here](http://plnkr.co/edit/R4vGhrSYvKJREMV7Q4rC?p=preview).
+
 Install and manage AngularStrap with Bower.
 
 `$ bower install angular-auto-validate --save`
