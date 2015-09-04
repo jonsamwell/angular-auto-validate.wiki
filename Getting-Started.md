@@ -4,6 +4,8 @@ Or
 
 See the basic working [Plunker here](http://plnkr.co/edit/R4vGhrSYvKJREMV7Q4rC?p=preview).
 
+See radio and checkboxes getting validated [here](http://plnkr.co/edit/HG0PoiRkEgbv2wCrLxLd?p=preview)
+
 Install and manage AngularStrap with Bower.
 
 `$ bower install angular-auto-validate --save`
