@@ -26,4 +26,6 @@ Form Level
    </form>
 ```
 
-The bootstrap 3 modifier is configured to show a spinner while waiting for the async validators to return.
+The bootstrap 3 modifier is configured to show a spinner while waiting for the async validators to return.  If you have a custom validation element modifier class you will need to implement a method called 'waitForAsyncValidators' which takes in an angular element.  See the Bootstrap 3 Element Modifier as an example:
+
+https://github.com/jonsamwell/angular-auto-validate/blob/master/src/services/bootstrap3ElementModifier.js#L210
