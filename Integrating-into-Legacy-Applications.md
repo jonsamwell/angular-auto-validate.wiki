@@ -17,7 +17,7 @@ Firstly disabled the library global.
 Then enable it on a per form basis:
 
 ```
-<form disableDynamicValidation="false" novalidate>
+<form disable-dynamic-validation="false" novalidate>
    ....
 </form>
 ```
