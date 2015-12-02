@@ -17,7 +17,7 @@ Firstly disabled the library global.
 Then enable it on a per form basis:
 
 ```
-<form disable-dynamic-validation="false" novalidate>
+<form ng-sumbit="vm.submit()" disable-dynamic-validation="false" novalidate>
    ....
 </form>
 ```
