@@ -6,6 +6,8 @@ See the basic working [Plunker here](http://plnkr.co/edit/R4vGhrSYvKJREMV7Q4rC?p
 
 See radio and checkboxes getting validated [here](http://plnkr.co/edit/HG0PoiRkEgbv2wCrLxLd?p=preview)
 
+See Async Validators and setting external validation message i.e. after a service call [here](http://plnkr.co/edit/kjGjBchrXH7LDc7Sa6Kp?p=preview)
+
 Install and manage Angular-Auto-Validate with Bower:
 
 `$ bower install angular-auto-validate --save`
